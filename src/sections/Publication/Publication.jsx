@@ -12,7 +12,7 @@ export default function Publication() {
       <div className="container">
         <SectionHeader
           label="Research"
-          title="Published Research"
+          title="Research Preprint"
           description="Contributing to the academic community."
         />
 
@@ -37,7 +37,7 @@ export default function Publication() {
 
           <h3 className={styles.pubTitle}>{publication.title}</h3>
           <div className={styles.pubAuthors}>{publication.authors}</div>
-          <div className={styles.pubPlatform}>{publication.platform} — IEEE-supported preprint</div>
+          <div className={styles.pubPlatform}>{publication.platform} preprint</div>
 
           <blockquote className={styles.pubAbstract}>
             {publication.abstract}

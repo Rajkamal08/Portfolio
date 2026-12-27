@@ -40,9 +40,9 @@ export default function GitHubStats() {
           {/* Stats */}
           <motion.div className={styles.githubStats} variants={staggerContainer}>
             {[
-              { icon: BookOpen, num: '15+', desc: 'Repositories', },
-              { icon: GitBranch, num: '200+', desc: 'Contributions', },
-              { icon: Star, num: '5+', desc: 'Projects Shipped', },
+              { icon: BookOpen, num: '21', desc: 'Public Repositories', },
+              { icon: Star, num: '8', desc: 'Repository Stars', },
+              { icon: GitBranch, num: '6', desc: 'Portfolio Projects', },
             ].map((stat, i) => (
               <motion.div key={i} className={styles.githubStat} variants={fadeInUp}>
                 <div className={styles.statIcon}>

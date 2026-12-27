@@ -47,8 +47,7 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p className={styles.heroDescription} variants={fadeInUp}>
-            Full Stack Engineer building production-ready mobile apps and AI-powered software.
-            IEEE-published researcher with hands-on industry experience.
+            I build mobile apps and full-stack web products, with applied machine learning work in smartphone PPG signal assessment.
           </motion.p>
 
           <motion.div className={styles.heroCtas} variants={fadeInUp}>
@@ -163,7 +162,7 @@ export default function Hero() {
 
                         {/* Developer Identity */}
                         <h3 className={styles.profileName}>Raj Kamal Mehta</h3>
-                        <p className={styles.profileTitle}>B.Tech Computer Science • IEEE Published</p>
+                        <p className={styles.profileTitle}>B.Tech Computer Science • TechRxiv Research Preprint</p>
 
                         {/* Tech Stack Card */}
                         <div className={styles.profileCard}>
@@ -188,7 +187,7 @@ export default function Hero() {
                             <span className={styles.cardHeaderTitle}>Career Highlights</span>
                           </div>
                           <p className={styles.cardText}>
-                            2 Industry Internships • IEEE-supported PPG Research • 5+ Production Projects Shipped.
+                            React Native and full-stack development • smartphone PPG research • 6 portfolio projects.
                           </p>
                         </div>
                       </motion.div>
@@ -205,7 +204,7 @@ export default function Hero() {
                         transition={{ duration: 0.22 }}
                       >
                         <div className={styles.phoneAppName}>Work Experience</div>
-                        <div className={styles.phoneAppTag}>Industry Internships & Research</div>
+                        <div className={styles.phoneAppTag}>Industry Internship & Research Training</div>
 
                         {/* Experience 1: AMSN */}
                         <div className={styles.phoneCard}>
@@ -217,7 +216,7 @@ export default function Hero() {
                             <span className={styles.expPill}>REST APIs</span>
                           </div>
                           <p className={styles.cardText}>
-                            Engineered responsive mobile & web interfaces, resolved critical UI bugs, and improved cross-platform performance.
+                            Built responsive web and mobile screens and resolved UI issues across existing applications.
                           </p>
                         </div>
 
@@ -232,7 +231,7 @@ export default function Hero() {
                             <span className={styles.expPill}>DSP</span>
                           </div>
                           <p className={styles.cardText}>
-                            Built cardiovascular PPG optical monitoring system with 95% accuracy; co-authored research paper on TechRxiv.
+                            Built a smartphone PPG signal assessment pipeline and co-authored a TechRxiv preprint.
                           </p>
                         </div>
                       </motion.div>

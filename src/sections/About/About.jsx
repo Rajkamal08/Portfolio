@@ -19,8 +19,8 @@ export default function About() {
             viewport={viewportOnce}
           >
             <p className={styles.aboutText}>
-              {personalInfo.about.split(/(React Native|Full Stack Development|Machine Learning|IEEE-supported research publication)/g).map((part, i) => {
-                if (['React Native', 'Full Stack Development', 'Machine Learning', 'IEEE-supported research publication'].includes(part)) {
+              {personalInfo.about.split(/(React Native|full-stack development|Node\.js|TechRxiv preprint)/g).map((part, i) => {
+                if (['React Native', 'full-stack development', 'Node.js', 'TechRxiv preprint'].includes(part)) {
                   return <span key={i} className={styles.aboutHighlight}>{part}</span>;
                 }
                 return part;
