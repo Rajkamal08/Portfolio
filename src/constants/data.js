@@ -187,6 +187,22 @@ export const projects = [
     color: '#F97316',
     image: '/projects/food_delivery.png',
   },
+  {
+    id: 'algoviz',
+    title: 'AlgoViz',
+    subtitle: 'Interactive Data Structures & Algorithms Visualizer',
+    tagline: ['Explore.', 'Trace.', 'Understand.'],
+    description: 'An interactive visualizer for data structures and algorithms with step controls, pseudocode highlighting, complexity notes, and live state inspection.',
+    problem: 'It can be hard to connect algorithm pseudocode with the changing data structures and variables during execution.',
+    solution: 'Created step-by-step visual lessons for trees, sorting, graphs, dynamic programming, hashing, and backtracking, with shareable routes and keyboard controls.',
+    metrics: ['Step-by-step playback', 'Pseudocode highlighting', 'Complexity notes', 'Shareable demos'],
+    tech: ['React', 'JavaScript', 'Vite', 'GitHub Actions'],
+    github: 'https://github.com/Rajkamal08/algoviz-dsa-visualizer',
+    demo: 'https://rajkamal08.github.io/algoviz-dsa-visualizer/',
+    year: '2026',
+    featured: false,
+    color: '#8B5CF6',
+  },
 ];
 
 export const publication = {
